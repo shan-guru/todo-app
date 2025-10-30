@@ -1,0 +1,30 @@
+# Xcode
+*.xcuserstate
+*.xcuserdatad
+*.xcscheme
+xcuserdata/
+DerivedData/
+*.swiftpm/
+.build/
+*.pbxuser
+*.mode1v3
+*.mode2v3
+*.perspectivev3
+*.hmap
+*.ipa
+*.dSYM.zip
+*.dSYM
+*.app
+*.o
+*.a
+*.framework
+
+# macOS
+.DS_Store
+
+# App packaging
+*.app
+*.ipa
+*.dSYM.zip
+*.dSYM
+
